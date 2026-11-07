@@ -11,7 +11,7 @@ Official website and marketing portal for **Mantra Chanting: Japa Mala** (iOS & 
 
 ## 🌟 Key Features
 - **Tactile Bead Haptics**: Realistic bead-slide vibrations on Apple Watch and iPhone.
-- **Multilingual Speech Counting**: Acoustic hands-free voice chanting recognition across 9 traditions.
+- **Multilingual Speech Counting**: Apple-managed speech matching and sound-peak counting on supported iPhones; availability depends on device, language, permissions and services.
 - **Standalone Apple Watch**: Offline counting and streak tracking phone-free.
 - **Platform-specific privacy**: See privacy.html for Firebase disclosures and the upcoming ad-supported Android edition.
 
@@ -33,3 +33,11 @@ New ivory/saffron light design on the shared English homepage, dedicated `/andro
 Validation: nine English pages pass local links/assets/anchors, one-H1 and XML sitemap checks. Desktop and 390/320-pixel mobile previews inspected; FAQ interaction and pointer/Enter-key browser counter/reset verified. New remote iPhone free-tier ads/Premium/privacy disclosures from fe73194 preserved. Non-English pages retained from the latest remote commit. No App Store/Play Console changes made.
 
 Existing privacy.html and contact.html URLs are unchanged. Contact now includes the FormSubmit support form to the existing developer inbox; no live test enquiry was sent.
+
+## Factual content and search discovery - 7 November 2026
+
+Expanded /ios/ with verified1.6 counting modes, six visual styles, sound controls, offline limits and pricing/ad explanation. Added visible FAQs with matching JSON-LD; no fabricated ratings or search-placement promises. Added three developer-authored app guides linked from home, iOS, hub and sitemap: count-108-mantras-apple-watch.html, speech-and-clap-counting.html, mantra-chanting-offline.html. Updated localized version metadata and removed conflicting Spanish ad-free/Hindi zero-collection/material-specific haptics claims. Replaced llms.txt with a factual platform-specific summary. Corrected the legacy guide's unsupported physical-recovery claim; retained its established filename.
+
+The origin root robots.txt already explicitly allows OAI-SearchBot and advertises the app sitemap. Repository-level robots.txt is not the origin's authoritative robots file; no additional crawler permission was needed or changed. Allowing crawling, semantic HTML, JSON-LD and an optional llms.txt do not guarantee indexing, rich results, AI recommendations or downloads. No analytics/tracking, redirects, new domain or hosting migration added.
+
+All prior paths/anchors and App Store URLs retained. privacy.html and contact.html are byte-identical to their pre-task working-copy contents; the pre-existing uncommitted privacy edit is not part of this update. Existing FormSubmit recipient/action unchanged; no message sent. Sitemap includes old URLs plus three new guides; lastmod reflects edited pages, not a claimed crawl date.
