@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Join a Satsang Circle · Mantra Chanting</title>
+<style>
+body{background:radial-gradient(ellipse at top,#39271e,#0d0d14 65%);color:#fff5e6;font:17px/1.6 system-ui;min-height:100svh;margin:0;display:grid;place-items:center}main{max-width:27rem;text-align:center;padding:2rem}h1{font:2.1rem Georgia}a,output{color:#ffc155}output{display:block;font:600 1.45rem monospace;letter-spacing:.12em;margin:1.5rem 0}#open{background:#ffba42;color:#1a1004;display:block;border-radius:99px;padding:12px;text-decoration:none;font-weight:bold}
+</style>
+<main>
+<svg viewBox="-50 -50 100 100" width="96" fill="none" stroke="#ffc155" aria-hidden="true"><circle r="47"/><g id="flower"></g></svg>
+<h1>Join a Satsang Circle</h1>
+<p id="note">Ask your friend for a new invitation link or their 12-character code.</p>
+<div id="invite" hidden><output id="code"></output><a id="open">Open Mantra Chanting</a>
+<p>Or go to Leaderboard → Circle in the Android app, create your own code and tap Add friend.</p></div>
+<a href="https://play.google.com/store/apps/details?id=com.mantrachanting.android">Get the Android app</a>
+</main>
+<script>
+for(let i=0;i<12;i++){
+ const petal=document.createElementNS("http://www.w3.org/2000/svg","path");
+ petal.setAttribute("d","M0 -6 Q-15 -21 0 -41 Q15 -21 0 -6");
+ petal.setAttribute("transform","rotate("+i*30+")");
+ document.getElementById("flower").append(petal);
+}
+const code=location.hash.slice(1);
+if(/^[A-Z2-9]{12}$/.test(code)){
+ document.getElementById('invite').hidden=false;
+ document.getElementById('code').textContent=code;
+ document.getElementById('note').textContent='Open the app to request a connection. Your friend must accept before you can compare Japa and streaks.';
+ document.getElementById('open').href='intent://circle/'+code+'#Intent;scheme=mantrachanting;package=com.mantrachanting.android;end';
+}
+</script>
+</html>
